@@ -799,3 +799,199 @@ El análisis de patentabilidad concluyó que el sistema completo no cumpliría e
 <a id="ref41"></a>[41] L. Zúñiga, A. Oswald y J. Sánchez, “Efecto de la fertilización orgánica e inorgánica sobre variedades de papas nativas en la sierra central de Perú,” en XXIII Congreso de la Asociación Latinoamericana de la Papa: Memorias, Universidad Nacional de Mar del Plata, Argentina, 2008, pp. 123–124. Consultado: 30-oct-2026. [En línea]. Disponible: https://pgc-snia.inia.gob.pe:8443/jspui/bitstream/inia/784/1/Zu%c3%b1iga-Efecto_fertilizaci%c3%b3n_org%c3%a1nica_inorg%c3%a1nica.pdf
 
 <a id="ref42"></a>[42] H. A. Cabrera Hoyos y F. Escobal Valencia, Buenas prácticas agrícolas en el cultivo de papa. Cajamarca, Perú: Instituto Nacional de Innovación Agraria, Estación Experimental Agraria Baños del Inca, 2013. Consultado: 30-oct-2026. [En línea]. Disponible: https://pgc-snia.inia.gob.pe:8443/jspui/bitstream/inia/109/1/Cultivo_papa_Cajamarca_2013.pdf
+
+
+---
+
+# Anexo A. Sustento químico y cálculo de plausibilidad de NH₃ en GREENPLANT
+
+> **Actualización complementaria — 26 de noviembre de 2026.** Este anexo incorpora el sustento químico del ensayo posterior sin sustituir el diseño conceptual del TRL 2. Las dosis de 0,31 y 0,63 g por maceta y el volumen libre de 3,9 L de las secciones originales corresponden a la propuesta inicial; los 6–7 g y 6,1 L de este anexo corresponden al escenario posterior descrito en el documento de sustento. No son condiciones equivalentes ni resultados de validación del TRL 2.
+
+**Fuente:** *Sustento químico y cálculo de plausibilidad de NH₃ en GREENPLANT*, documento del equipo, 26 de noviembre de 2026.
+
+## A.1. Objeto y corrección del dato experimental
+
+Este documento sustenta la plausibilidad química de las lecturas de amoníaco (NH₃) reportadas por el prototipo GREENPLANT, considerando la dosis corregida de 6–7 g de urea para el ensayo evaluado. Para este cálculo, la cifra de 2 g de urea que aparece en una versión previa del informe TRL 4 se considera un dato documental por corregir y no se utiliza como entrada.
+
+> **Alcance de la corrección**
+>
+> Los cálculos siguientes asumen que los 6–7 g corresponden a la masa de urea aplicada en la cámara/ensayo al que se asocian las lecturas de 5–6.7 ppm. El informe final debe indicar la masa exacta (6 g o 7 g) y confirmar si fue por cámara, por planta o por conjunto de plantas. Si la dosis corresponde a una mezcla fertilizante y no a urea, se debe recalcular.
+
+Según la información proporcionada por el equipo, el sistema mostró lecturas de 5–6.7 ppm tanto en la pantalla LCD como en la plataforma web. En este documento se denominan “lecturas reportadas por el prototipo”. La concordancia entre LCD y web demuestra consistencia de visualización/transmisión si ambas reciben el mismo valor del firmware; no constituye por sí sola una calibración independiente del sensor.
+
+## A.2. Datos geométricos y supuestos de cálculo
+
+| Parámetro | Valor adoptado |
+| --- | --- |
+| Dimensiones internas del cubo | 20 × 20 × 20 cm |
+| Volumen geométrico total | 8,000 cm³ = 8.0 L |
+| Volumen de sustrato usado como referencia | 1.9 L (estimación previa del proyecto) |
+| Volumen gaseoso aproximado | 8.0 − 1.9 = 6.1 L |
+| Temperatura de referencia | 25 °C = 298.15 K |
+| Presión de referencia | 1 atm |
+| Dosis de urea corregida | 6–7 g en el ensayo evaluado |
+
+El volumen de 6.1 L es una aproximación de espacio gaseoso libre. Debe comprobarse con la geometría y los desplazamientos reales del recipiente, la planta y los componentes. La resta de 1.9 L no es una medición volumétrica directa del espacio de cabeza; el volumen real puede diferir por poros del sustrato, maceta, planta, sensores y fugas.
+
+## A.3. Estequiometría de la hidrólisis de la urea
+
+La hidrólisis de la urea es catalizada por la enzima ureasa. Una representación global simplificada del balance químico es:
+
+CO(NH₂)₂ + H₂O  →  2 NH₃ + CO₂
+
+En el sustrato acuoso, los productos también se describen como especies de amonio y carbonato/bicarbonato; el amoníaco y el amonio quedan relacionados por un equilibrio dependiente del pH y la temperatura [[2]](#ref2), [[46]](#ref46).
+
+La proporción molar del balance global es: 1 mol de urea → 2 mol de NH₃ y 1 mol de CO₂.
+
+### A.3.1. Masas molares y cálculo para 6 g y 7 g
+
+| Sustancia | Masa molar |
+| --- | --- |
+| Urea, CO(NH₂)₂ | 60.056 g/mol |
+| Amoníaco, NH₃ | 17.031 g/mol |
+| Dióxido de carbono, CO₂ | 44.009 g/mol |
+
+Primero se calculan los moles de urea:
+
+n(urea) = m(urea) / M(urea)
+
+Luego, por la relación estequiométrica, los moles teóricos de NH₃ son el doble:
+
+n(NH₃) = 2 × n(urea)
+
+Finalmente, la masa teórica de NH₃ se calcula como:
+
+m(NH₃) = n(NH₃) × 17.031 g/mol
+
+| Urea aplicada | Moles de urea | Moles teóricos de NH₃ | Masa teórica de NH₃ |
+| --- | --- | --- | --- |
+| 6 g | 6 / 60.056 = 0.09991 mol | 0.19981 mol | 3.403 g |
+| 7 g | 7 / 60.056 = 0.11656 mol | 0.23312 mol | 3.970 g |
+
+Para el CO₂, la relación es 1 mol por cada mol de urea: m(CO₂) = n(urea) × 44.009 g/mol. El máximo estequiométrico sería aproximadamente 4.397 g para 6 g de urea y 5.130 g para 7 g. En el sustrato, el carbono también puede permanecer como bicarbonato/carbonato; por ello, este resultado tampoco equivale a CO₂ gaseoso medido.
+
+> **Interpretación correcta**
+>
+> 3.403–3.970 g es la masa máxima teórica de NH₃ que podría formarse si toda la urea se hidrolizara y el nitrógeno de la urea se expresara como NH₃. No es la masa que necesariamente se volatiliza ni la que se encuentra simultáneamente en el aire de la cámara.
+
+### A.3.2. Número de moléculas: constante de Avogadro
+
+N = n × Nₐ     ;     Nₐ = 6.02214076 × 10²³ mol⁻¹
+
+Para 6 g de urea: N(NH₃) ≈ 0.19981 × 6.02214076 × 10²³ = 1.203 × 10²³ moléculas. Para 7 g: N(NH₃) ≈ 1.403 × 10²³ moléculas. La constante de Avogadro convierte moles en número de entidades; no convierte directamente una lectura del sensor en ppm [[43]](#ref43).
+
+## A.4. Cálculo de la masa gaseosa correspondiente a 5–6.7 ppm
+
+Para gases ideales, la fracción en volumen (ppmv) equivale aproximadamente a la fracción molar. Se utiliza la ecuación de estado:
+
+PV = nRT     →     n(aire) = PV / RT
+
+Con V = 6.1 L, P = 1 atm, T = 298.15 K y R = 0.082057 L·atm·mol⁻¹·K⁻¹:
+
+n(aire) = (1 × 6.1) / (0.082057 × 298.15) = 0.24933 mol
+
+Para concentraciones muy pequeñas como 5–6.7 ppm, la masa de NH₃ requerida en el espacio gaseoso se aproxima mediante:
+
+m(NH₃) ≈ (ppmv / 10⁶) × (PV / RT) × M(NH₃)
+
+Se usa M(NH₃) = 17.031 g/mol. El término ppmv/10⁶ representa la fracción molar de NH₃ en la mezcla gaseosa.
+
+| Concentración objetivo | Moles de NH₃ en fase gaseosa | Masa correspondiente |
+| --- | --- | --- |
+| 5.0 ppm | 1.247e-06 mol | 0.0212 mg |
+| 5.5 ppm | 1.371e-06 mol | 0.0234 mg |
+| 6.0 ppm | 1.496e-06 mol | 0.0255 mg |
+| 6.5 ppm | 1.621e-06 mol | 0.0276 mg |
+| 6.7 ppm | 1.671e-06 mol | 0.0285 mg |
+
+> **Resultado principal**
+>
+> Bajo los supuestos de 6.1 L de volumen gaseoso, 25 °C y 1 atm, el intervalo 5–6.7 ppm corresponde aproximadamente a 0.0212–0.0285 mg de NH₃ presente en el aire en el momento de la medición.
+
+### A.4.1. Comparación con el máximo estequiométrico
+
+La tabla compara la masa de NH₃ requerida en el espacio gaseoso con la masa máxima teórica generable por la urea. El porcentaje calculado es la fracción del máximo teórico que estaría presente en la fase gaseosa en ese instante; no es un porcentaje de volatilización acumulada medido.
+
+| Urea considerada | NH₃ máximo teórico | Fracción presente en el aire para 5–6.7 ppm |
+| --- | --- | --- |
+| 6 g | 3.403 g | 0.000624–0.000836 % |
+| 7 g | 3.970 g | 0.000535–0.000717 % |
+
+La comparación muestra que el intervalo reportado de 5–6.7 ppm no contradice el balance estequiométrico: la masa presente en el espacio de cabeza es muy pequeña frente al máximo teórico de NH₃ que podría formarse. Sin embargo, la estequiometría no determina qué fracción se volatiliza; el NH₃ puede permanecer disuelto, protonarse a NH₄⁺, adsorberse o transformarse por procesos microbianos.
+
+## A.5. Influencia del pH: equilibrio NH₄⁺ / NH₃
+
+En el sustrato, el nitrógeno amoniacal se distribuye entre ion amonio y amoníaco no ionizado:
+
+NH₄⁺  ⇌  NH₃ + H⁺
+
+La fracción de amoníaco no ionizado en la solución acuosa se puede estimar con:
+
+f(NH₃) = 1 / [1 + 10^(pKa − pH)]
+
+La EPA presenta la dependencia de pKa con la temperatura mediante la relación de Emerson:
+
+pKa = 0.09018 + 2729.92 / (273.2 + T)
+
+A 25 °C, pKa ≈ 9.245. Ejemplos de la fracción de NH₃ en el amoníaco total disuelto:
+
+| pH del medio acuoso | Fracción aproximada como NH₃ |
+| --- | --- |
+| 6 | 0.057 % |
+| 7 | 0.566 % |
+| 8 | 5.384 % |
+| 9 | 36.268 % |
+
+Estos porcentajes describen la especiación en solución, no la fracción de urea volatilizada ni la concentración gaseosa en la cámara. El pH local puede elevarse temporalmente alrededor de los gránulos de urea durante la hidrólisis. Para comparar variedades es necesario medir el pH real de cada sustrato y registrar temperatura y humedad [[45]](#ref45), [[2]](#ref2).
+
+## A.6. Relación con la lectura del MQ-137
+
+El MQ-137 es un sensor semiconductor basado en SnO₂. Su resistencia cambia en presencia de NH₃ y el circuito produce una señal de salida. El fabricante indica un rango nominal de 5–500 ppm, tensión del circuito y del calentador de 5.0 ± 0.1 V bajo condiciones estándar, resistencia de carga ajustable y precalentamiento superior a 48 horas. También advierte sensibilidad a algunas aminas orgánicas [[6]](#ref6).
+
+Para el circuito de prueba típico del fabricante, si VRL es el voltaje medido sobre la resistencia de carga RL:
+
+Rs = (Vc / VRL − 1) × RL
+
+Después se obtiene la razón Rs/R₀ y se utiliza la curva característica del fabricante o, preferentemente, una calibración experimental del sensor con concentraciones patrón de NH₃. La conversión empírica puede ajustarse en escala logarítmica:
+
+log₁₀(ppm) = a·log₁₀(Rs/R₀) + b
+
+Los coeficientes a y b deben determinarse con datos de calibración; no existe un par universal que permita convertir cualquier ADC a ppm. Si el módulo incorpora otro circuito, debe verificarse su esquema eléctrico antes de aplicar la ecuación de Rs.
+
+> **Interpretación de las lecturas reportadas**
+>
+> El equipo informa que el LCD y la plataforma mostraron 5–6.7 ppm. El cálculo químico demuestra que ese intervalo es físicamente plausible para el volumen considerado, pero no certifica la exactitud del MQ-137. La coincidencia entre LCD y web puede deberse a que ambos muestran el mismo dato calculado por el ESP32. La validación metrológica requiere gases patrón o un analizador de referencia, junto con el registro del ADC, VRL, RL, Vc, R₀, curva aplicada y condiciones de ensayo.
+
+## A.7. Conclusión técnica
+
+Tomando como dosis corregida 6–7 g de urea para el ensayo analizado, la reacción global de hidrólisis permite calcular un máximo teórico de 3.403–3.970 g de NH₃. Para un espacio gaseoso aproximado de 6.1 L a 25 °C y 1 atm, una concentración de 5–6.7 ppm equivale a aproximadamente 0.0212–0.0285 mg de NH₃ en el aire en el instante de medición.
+
+Por consiguiente, las lecturas de 5–6.7 ppm reportadas por GREENPLANT son compatibles con el balance de masa teórico: representan una cantidad muy pequeña del NH₃ que podría formarse. No obstante, el cálculo no predice la volatilización real ni valida por sí mismo la medición del MQ-137. Para cerrar la justificación experimental se requiere conocer el pH y humedad del sustrato, la temperatura real, el tiempo desde la fertilización, la masa exacta aplicada, el volumen gaseoso efectivo y la calibración independiente del sensor.
+
+## A.8. Datos que deben quedar documentados en la versión final del TRL 4
+
+| Dato | Evidencia requerida |
+| --- | --- |
+| Dosis de urea | Registrar 6 g o 7 g exactos y señalar si es por cámara, por planta o por ensayo. |
+| Composición del fertilizante | Adjuntar etiqueta o ficha del producto y porcentaje de N (p. ej., urea comercial 46 % N). |
+| Cámara | Verificar volumen gaseoso real; 6.1 L es un valor aproximado basado en 8 L menos 1.9 L. |
+| Sustrato | Medir pH y humedad de la mezcla antes/después del ensayo. |
+| MQ-137 | Registrar ADC, VRL, Vc, RL, Rs/R₀, firmware y curva utilizada. |
+| Validación ppm | Comparar con gas patrón o analizador de NH₃ independiente y registrar incertidumbre. |
+| Trazabilidad | Conservar los registros originales del prototipo y distinguirlos de columnas añadidas manualmente en hojas de cálculo. |
+
+## Referencias complementarias del anexo
+
+<a id="ref43"></a>[43] International Union of Pure and Applied Chemistry. (2025). Avogadro constant. In Compendium of Chemical Terminology (the Gold Book). https://goldbook.iupac.org/terms/view/A00543/html
+
+<a id="ref44"></a>[44] National Center for Biotechnology Information. (2025). PubChem compound summary for CID 1176: Urea. PubChem. https://pubchem.ncbi.nlm.nih.gov/compound/urea
+
+La fuente correspondiente ya figura en las referencias originales: [[2]](#ref2).
+
+<a id="ref45"></a>[45] U.S. Environmental Protection Agency. (1998). 1998 update of ambient water quality criteria for ammonia (EPA 822-R-98-008). https://www.epa.gov/sites/default/files/2019-02/documents/update-wqc-ammonia-1998.pdf
+
+<a id="ref46"></a>[46] University of Nebraska–Lincoln Extension. (2023). Nutrient management for agronomic crops in Nebraska (EC155; T. M. Shaver, Ed.). https://extensionpubs.unl.edu/publication/ec155/2023/pdf/view/ec155-2023.pdf
+
+La fuente correspondiente ya figura en las referencias originales: [[6]](#ref6).
+
+> **Nota de seguridad:** los cálculos son teóricos y no deben emplearse para generar ni acumular NH₃ en una cámara cerrada. El amoníaco puede alcanzar concentraciones peligrosas; cualquier prueba de calibración debe realizarse con gas patrón, equipos apropiados y procedimientos de laboratorio con ventilación y control de exposición.
